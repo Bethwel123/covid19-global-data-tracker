@@ -39,4 +39,3 @@ jupyter notebook notebooks/covid_analysis.ipynb
 
 4. Run the analysis
 
-Follow the instructions in the notebook to run the analysis and visualize the data.

@@ -1,0 +1,26 @@
+
+---
+
+### **3️⃣ scripts/data_cleaning.py** (optional starter)
+
+```python
+import pandas as pd
+
+# Load dataset
+df = pd.read_csv("../data/owid-covid-data.csv")
+
+# Filter selected countries
+countries = ["Kenya", "USA", "India"]
+df = df[df["location"].isin(countries)].copy()
+
+# Convert date column
+df["date"] = pd.to_datetime(df["date"])
+
+# Fill missing values
+df["total_cases"] = df["total_cases"].fillna(0)
+df["total_deaths"] = df["total_deaths"].fillna(0)
+df["total_vaccinations"] = df["total_vaccinations"].fillna(0)
+
+# Save cleaned file
+df.to_csv("../data/cleaned_covid_data.csv", index=False)
+print("Data cleaned and saved to cleaned_covid_data.csv")
